@@ -47,10 +47,21 @@ Software Engineering Student at **Al-Azhar University - Gaza, Palestine** ðŸ‡µðŸ
 <hr>
 
 <div align="center">
-  <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&color=0077B5&style=for-the-badge" height="31" />
-  <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&color=D14836&style=for-the-badge" height="31" />
-  <img src="https://img.shields.io/static/v1?message=Whatsapp&logo=whatsapp&color=25D366&style=for-the-badge" height="31" />
-  <img src="https://img.shields.io/static/v1?message=Visual%20Studio%20Marketplace&logo=visualstudio&color=e2165e&style=for-the-badge" height="31" />
+  <a href="https://www.linkedin.com/in/tala-altawil-46a410283/" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&color=0077B5&style=for-the-badge" height="31" />
+  </a>
+
+  <a href="mailto:talaaltawil2003@gmail.com">
+    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&color=D14836&style=for-the-badge" height="31" />
+  </a>
+
+  <a href="https://wa.me/XXXXXXXXXXX" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=Whatsapp&logo=whatsapp&color=25D366&style=for-the-badge" height="31" />
+  </a>
+
+  <a href="https://marketplace.visualstudio.com/" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=Visual%20Studio%20Marketplace&logo=visualstudio&color=e2165e&style=for-the-badge" height="31" />
+  </a>
 </div>
 
 <br>
