@@ -1,108 +1,30 @@
-<div align="center">
-  <img height="250" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExMzk1OTdjZWJmdTNqZ2VqeXE1MmlxNjN1eGc0OWhjcTRnYzNlNndycSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/EbE4N87Yc90lO/giphy.gif" />
-  <h3>“Coding is like playing piano” 🎹</h3>
-</div>
+# Tala Ashraf Altawil
 
-<hr>
+### Software Engineer | Aspiring Full-Stack .NET Developer
 
-<h1 align="center">Hi there! 👋 I'm coding my way through life 💻🎹</h1>
+Gaza, Palestine 🇵🇸 · [LinkedIn](https://www.linkedin.com/in/tala-altawil-46a410283/)
 
-### 👩‍💻 About Me
+I'm a Software Engineering graduate from Al-Azhar University – Gaza. I enjoy solving problems and turning ideas into clear, structured software.
 
-Hi, I'm **Tala Ashraf Altawil** 🎓  
-Software Engineering Student at **Al-Azhar University - Gaza, Palestine** 🇵🇸  
+I'm following the Programming Advices roadmap and currently building my skills in C#, .NET, Windows Forms, MySQL, and Git. My goal is to grow into a Full-Stack .NET Developer with strong software engineering foundations.
 
-- 🔭 Currently learning **C++, OOP, and problem-solving** using Visual Studio 💻  
-- 🎹 Passionate about coding, learning, and building creative projects  
-- 🚀 Following the **Abu-Hadhoud Roadmap** to level up my skills  
+### Current focus
 
-<hr>
+- C# and .NET Framework
+- Windows Forms and desktop application development
+- MySQL and database fundamentals
+- Git and GitHub
+- Writing structured, reusable, and maintainable code
 
-### 🛠 Language and Tools
+### Technical toolkit
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" height="40" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" />
-</div>
+C++ · C# · .NET Framework · Windows Forms · MySQL · Git · HTML · CSS · JavaScript (foundational)
 
-<hr>
+### Learning roadmap
 
-### 💻 Featured Projects
+- **Stage One — Completed:** Programming foundations, algorithms and problem solving, C++, object-oriented programming, data structures, networking, and APIs
+- **Stage Two — In progress:** C# and .NET, Windows Forms, databases, Git and GitHub, and practical software development
 
-<ul>
-  <li><strong>Project 1</strong> — <a href="https://github.com/TALA-ALTAWIL/Rock-Paper-Scissors-Project">Rock-Paper-Scissors Project</a></li>
-  <li><strong>Project 2</strong> — Math Quiz Game Project</li>
-  <li><strong>Project 3</strong> — <a href="https://github.com/TALA-ALTAWIL/Banking-Management-System">🏦 Banking Management System</a></li>
-</ul>
+### A little more
 
-<hr>
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/tala-altawil-46a410283/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&color=0077B5&style=for-the-badge" height="31" />
-  </a>
-
-  <a href="mailto:talaaltawil2003@gmail.com">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&color=D14836&style=for-the-badge" height="31" />
-  </a>
-
-  <a href="https://wa.me/XXXXXXXXXXX" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Whatsapp&logo=whatsapp&color=25D366&style=for-the-badge" height="31" />
-  </a>
-
-  <a href="https://marketplace.visualstudio.com/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Visual%20Studio%20Marketplace&logo=visualstudio&color=e2165e&style=for-the-badge" height="31" />
-  </a>
-</div>
-
-<br>
-
-<div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=TALA-ALTAWIL.TALA-ALTAWIL&" height="50" />
-</div>
-
-<br>
-
-<div align="center"> <img src="https://github-readme-stats.vercel.app/api?username=TALA-ALTAWIL&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="200" alt="stats graph" /> </div> <div align="center"> <img src="https://streak-stats.demolab.com?user=TALA-ALTAWIL&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5" height="150" /> <img src="https://github-readme-stats.vercel.app/api/top-langs?username=TALA-ALTAWIL&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="200" alt="languages graph" /> </div>
-
-<br>
-
-<div>
-  
-### 🎯 Achievements & Progress
-
-- Solved **~300 programming problems** 💻  
-- Started diving deeper into **OOP concepts** 🎯  
-- Completed **8 courses** on the Abu-Hadhoud Roadmap 📚
-- Practicing with small projects 🛠️
-###
-<hr>
-
-### 🏆 GitHub Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=TALA-ALTAWIL&theme=dracula&column=-1&row=1&margin-w=8&margin-h=8" />
-</div>
-
-<hr>
-
-<pre>
-<code>#include &lt;iostream&gt;
-using namespace std;
-
-int main() {
-    cout << "👋 Welcome to my GitHub page!" << endl;
-    cout << "Feel free to explore my repos, share ideas, give feedback or just say hi! 😊" << endl; 
-    cout << "Let's code together! 💻🎹" << endl;
-    return 0;
-}
-</code></pre>
+I like breaking complex problems into manageable steps and improving through consistent practice. Outside coding, I'm a pianist — hence **Code Pianist** 🎹.
